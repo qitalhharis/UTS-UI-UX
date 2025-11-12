@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Civitas Akademika</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 400px;
+            padding: 20px;
+            border: 2px solid black; /* Garis kotak luar */
+            background-color: white;
+            box-shadow: 5px 5px 0px 0px #888; /* Efek bayangan minimalis */
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid black;
+            padding: 5px;
+            background-color: #eee;
+        }
+
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            padding-left: 5px;
+        }
+
+        .form-row {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .label-col {
+            flex: 1;
+            font-weight: bold;
+        }
+
+        .input-col {
+            flex: 2;
+        }
+
+        .input-col input[type="text"], 
+        .input-col input[type="file"] {
+            width: 100%;
+            padding: 3px;
+            box-sizing: border-box;
+            border: 1px solid black;
+        }
+
+        .radio-group label {
+            margin-right: 15px;
+        }
+        
+        button {
+            border: 1px solid black;
+            padding: 5px 15px;
+            background-color: #ccc;
+            cursor: pointer;
+        }
+
+        .daftar-button {
+            float: right;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div style="font-size: 1.2em; font-weight: bold;">Cari Sivitas Akademika</div>
+        <div class="search-box">
+            <input type="text" placeholder="search">
+            <span>&#128269;</span> 
+        </div>
+    </div>
+
+    <form>
+        <div class="form-row">
+            <div class="label-col">Nama Lengkap :</div>
+            <div class="input-col">Harits Achmad Qital</div>
+        </div>
+
+        <div class="form-row">
+            <div class="label-col">Asal Prodi :</div>
+            <div class="input-col">Teknik Informatika</div>
+        </div>
+        
+        <div class="form-row">
+            <div class="label-col">Status :</div>
+            <div class="input-col">Mahasiswa</div>
+        </div>
+
+        <div class="form-row">
+            <div class="label-col">Jenis Kendaraan :</div>
+            <div class="input-col radio-group">
+                <input type="radio" id="motor" name="jenis_kendaraan" value="Motor" checked>
+                <label for="motor">Motor</label>
+                <input type="radio" id="mobil" name="jenis_kendaraan" value="Mobil">
+                <label for="mobil">Mobil</label>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label-col">NoPol</div>
+            <div class="input-col">
+                <input type="text" name="nopol" style="width: 95%;">
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="label-col">Merk</div>
+            <div class="input-col">
+                <input type="text" name="merk" style="width: 95%;">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label-col">Upload STNK</div>
+            <div class="input-col" style="display: flex;">
+                <input type="text" disabled placeholder="" style="flex: 1; margin-right: 5px;">
+                <button type="button">Browse</button>
+            </div>
+        </div>
+        
+        <div class="daftar-button">
+            <button type="submit">Daftar</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
+ 
